@@ -16,7 +16,7 @@ I discover and characterize novel viruses in bats and other wildlife (One Health
 | Read QC and trimming | FastQC, BBDuk |
 | De novo assembly and redundancy removal | MEGAHIT, SPAdes (meta, metaviral, rnaviral), CD-HIT |
 | Taxonomic classification | BLAST+, DIAMOND, MEGAN, Kraken, TaxonKit |
-| Profile-based homology | HMMER |
+| Profile-based homology and functional annotation | HMMER, InterProScan, Pfam |
 | Mapping and file processing | Bowtie2, samtools, seqkit, seqtk |
 | Phylogenetics and evolution | IQ-TREE, BEAST, RDP |
 | Languages | Bash, Python (pandas, Biopython), R (tidyverse, ggplot2, vegan) |
@@ -24,7 +24,7 @@ I discover and characterize novel viruses in bats and other wildlife (One Health
 
 ## Selected work
 
-- Virome Analysis of South American Arthropodophagous Bat Species With Sequence- and Profile-Based Homology Approaches Reveals Hidden RNA Virus Diversity: [preprint](https://www.preprints.org/manuscript/202610.1900)
+- Virome Analysis of South American Arthropodophagous Bat Species With Sequence- and Profile-Based Homology Approaches Reveals Hidden RNA Virus Diversity: [Viruses, 2026](https://doi.org/10.3390/v18111289)
 - Identification and Characterization of Novel Alphacoronaviruses in *Tadarida brasiliensis* (Chiroptera, Molossidae) from Argentina: Insights into Recombination as a Mechanism Favoring Bat Coronavirus Cross-Species Transmission.: [Microbiology Spectrum, 2023](https://doi.org/10.1128/spectrum.02047-23)
 - Viral Metagenomic Data Analyses of Five New World Bat Species from Argentina: Identification of 35 Novel DNA Viruses: [Microorganisms, 2022](https://doi.org/10.3390/microorganisms10020266)
 
